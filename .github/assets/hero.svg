@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Finance AI Labs">
+  <defs>
+    <pattern id="grid-finance-ai-labs" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0a0a0a" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="#f4f1ec"/>
+  <rect width="1280" height="320" fill="url(#grid-finance-ai-labs)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="#0a0a0a"/>
+  <rect x="0" y="314" width="1280" height="6" fill="#0a0a0a"/>
+  <rect x="0" y="0" width="6" height="320" fill="#0a0a0a"/>
+  <rect x="1274" y="0" width="6" height="320" fill="#0a0a0a"/>
+
+  <rect x="40" y="40" width="280" height="240" fill="#0a0a0a"/>
+  <rect x="48" y="48" width="264" height="224" fill="#ff4d2e"/>
+  <text x="180" y="190" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="72" font-weight="900" fill="#0a0a0a" letter-spacing="-2">FAI</text>
+  <text x="180" y="252" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="11" font-weight="700" fill="#0a0a0a" letter-spacing="3">AGENTIC AI · CORPORATE FINANCE</text>
+
+  <text x="360" y="116"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="11" font-weight="700" fill="#6b6b6b" letter-spacing="3">// FINANCE-AI-LABS · SHEHARYAR MONNOO</text>
+  <text x="360" y="180"
+        font-family="Inter,system-ui,-apple-system,sans-serif"
+        font-size="46" font-weight="900" fill="#0a0a0a" letter-spacing="-2">Finance AI Labs</text>
+  <text x="360" y="226"
+        font-family="Inter,system-ui,-apple-system,sans-serif"
+        font-size="16" font-weight="500" fill="#6b6b6b">Ten agentic-AI projects for corporate finance, M&A, healthcare RCM, and FP&A.</text>
+
+  <rect x="360" y="252" width="120" height="28" fill="#0a0a0a"/>
+  <text x="420" y="271" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="10" font-weight="700" fill="#ff4d2e" letter-spacing="2">AGENTIC AI</text>
+  <rect x="488" y="252" width="120" height="28" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+  <text x="548" y="271" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="10" font-weight="700" fill="#0a0a0a" letter-spacing="2">PYTHON 3.11+</text>
+  <rect x="616" y="252" width="100" height="28" fill="none" stroke="#0a0a0a" stroke-width="2"/>
+  <text x="666" y="271" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="10" font-weight="700" fill="#0a0a0a" letter-spacing="2">MIT</text>
+</svg>
